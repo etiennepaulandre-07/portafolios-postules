@@ -1,0 +1,705 @@
+{
+ "empresa": "Paris (Cencosud)",
+ "cargo": "Subgerente Marketing Digital Paris.cl",
+ "token": "v-paris-95585339",
+ "nombre": "Paul Andre Etienne Morales",
+ "nombre_corto": "Paul Etienne",
+ "titular": "Marketing Digital y Growth | Performance y Medios | Medición e Incrementalidad | CRM | IA",
+ "contacto": {
+  "email": "etienne.paul.andre@gmail.com",
+  "tel": "+56 9 4620 8116",
+  "ubicacion": "Santiago, Chile",
+  "linkedin": "https://www.linkedin.com/in/paul-andre-etienne-morales07",
+  "portafolio": "https://claude.ai/artifact/GN5ZobBi2Q6syeAcFJ6VQw"
+ },
+ "descripcion": "Especialista en marketing digital y growth con 6 años de experiencia, la mayor parte en fintech (Tenpo, Yape, Capitaria). Estrategia full funnel, medios y performance, medición del impacto real (atribución, incrementalidad, inferencia causal), CRM y automatización con IA; coordinación de agencias y equipos transversales.",
+ "perfil": "Especialista en marketing digital y growth con 6 años de experiencia, principalmente en fintech. Lidera estrategias full funnel que conectan medios y performance, canales propios y CRM con resultados de negocio; mide el impacto real de la inversión con atribución, incrementalidad e inferencia causal; trabaja SEO y CRO en campañas de activación y hábito; coordina agencias (Ogilvy, Rock n Roll) y equipos transversales en varios países.",
+ "hilo": {
+  "tension": "Paris invierte en digital a lo largo de todo el funnel y en varios canales: el desafío es saber qué parte de la venta mueve de verdad cada peso invertido.",
+  "transformacion": "Una estrategia full funnel donde la inversión se asigna según su impacto medido, con agencias y equipos alineados a los mismos objetivos.",
+  "prueba": "Yape: facturación mensual de USD 40K a 140K en 6 meses con propensión y experimentos causales (confianza >95%), coordinando agencias y un equipo transversal; Capitaria: más de USD 900K al año en medios en 4 países, con atribución y cohortes.",
+  "puente": "En Paris ordenaría la medición de la inversión digital y reasignaría el mix según incrementalidad, sin experiencia previa en retail pero con un método que se traslada.",
+  "frase_firma": "la medición ordena, el negocio decide"
+ },
+ "casos": [
+  {
+   "id": "yape",
+   "empresa": "Yape",
+   "titulo": "Facturación con propensión e inferencia causal",
+   "resumen": "Proyecto de revenue: facturación mensual de pago de servicios de USD 40K a 140K en 6 meses, con medios pagados (DV360, YouTube) y push. 200K usuarios segmentados con propensión y 8 clusters; experimentos por canal con grupo de control e inferencia causal (confianza mayor a 95%). Coordiné un equipo transversal (2 analistas, 1 diseño, head de data e implementación) y agencias (Ogilvy, Rock n Roll).",
+   "cifras": [
+    "facturación mensual de USD 40K a 140K en 6 meses",
+    "experimentos con confianza mayor a 95%",
+    "200K usuarios segmentados"
+   ],
+   "periodo": "2021–2024",
+   "eje": "Crecimiento",
+   "tags": [
+    "Full funnel",
+    "Inferencia causal",
+    "Agencias"
+   ],
+   "metrica": {
+    "valor": "USD 40K → 140K",
+    "que": "facturación mensual en 6 meses"
+   }
+  },
+  {
+   "id": "capitaria",
+   "empresa": "Capitaria",
+   "titulo": "Medios y atribución en 4 mercados",
+   "resumen": "Más de USD 900K al año en Meta, Google Ads y LinkedIn para Perú, Uruguay, Chile y México. Atribución first touch con trazabilidad UTM hasta cierres en Salesforce, data mart diario en Python y Power BI y cohortes por anuncio para optimizar el mix.",
+   "cifras": [
+    "ingresos +89% (+USD 1M)",
+    "conversión lead a cliente en mes 0 de 0,30% a 0,67%",
+    "primer depósito promedio de CLP 2,5M a 4,5M"
+   ],
+   "periodo": "2024–2025",
+   "eje": "Performance",
+   "tags": [
+    "Medios",
+    "Atribución",
+    "Cohortes"
+   ],
+   "metrica": {
+    "valor": "+89%",
+    "que": "ingresos (+USD 1M)"
+   }
+  },
+  {
+   "id": "tenpo-med",
+   "empresa": "Tenpo",
+   "titulo": "Medición e incrementalidad en canales propios",
+   "resumen": "Atribución con Singular (MMP), incrementalidad e inferencia causal con grupos de control y modelos incrementales en campañas de canales propios, SEO y CRO en campañas de activación y hábito, y taxonomía de eventos y campañas (en curso).",
+   "cifras": [],
+   "periodo": "actual",
+   "eje": "Medición",
+   "tags": [
+    "MMP",
+    "Incrementalidad",
+    "CRO"
+   ],
+   "metrica": {
+    "valor": "MMP + control",
+    "que": "atribución e incrementalidad en canales propios"
+   }
+  },
+  {
+   "id": "smart",
+   "empresa": "Tenpo",
+   "titulo": "Automatización con IA: Smart Campaign",
+   "resumen": "Flujos en n8n con agentes de IA que convierten un brief en Jira en una campaña desplegada vía API, con controles de seguridad y aprobación humana.",
+   "cifras": [
+    "20% del total de acciones, automatizadas"
+   ],
+   "periodo": "actual",
+   "eje": "IA",
+   "tags": [
+    "Agentes de IA",
+    "APIs",
+    "n8n"
+   ],
+   "metrica": {
+    "valor": "20%",
+    "que": "de las acciones de marketing, automatizadas"
+   }
+  }
+ ],
+ "matriz": [
+  {
+   "requisito": "Estrategia de marketing digital full funnel ligada a ventas",
+   "evidencia": [
+    "yape",
+    "capitaria"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Medir el impacto con atribución, incrementalidad y modelos de medición",
+   "evidencia": [
+    "tenpo-med",
+    "yape",
+    "capitaria"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Monitoreo del mix de inversión y mejora continua con datos",
+   "evidencia": [
+    "capitaria"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Presupuesto, rentabilidad y relación con agencias y plataformas",
+   "evidencia": [
+    "capitaria",
+    "yape"
+   ],
+   "ajuste": "Fuerte",
+   "nota": "Agencias Ogilvy y Rock n Roll en Yape; contratos con Google, Meta y CleverTap."
+  },
+  {
+   "requisito": "SEO/SEM, planificación de medios, omnicanal, CRO y GA4",
+   "evidencia": [
+    "capitaria",
+    "tenpo-med"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "IA y automatización",
+   "evidencia": [
+    "smart"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Liderar equipos y agencias (4+ años)",
+   "evidencia": [
+    "yape"
+   ],
+   "ajuste": "Parcial",
+   "nota": "Equipos transversales y agencias en Yape; una persona a cargo en Capitaria y en Tenpo."
+  },
+  {
+   "requisito": "10+ años en marketing",
+   "evidencia": [],
+   "ajuste": "Brecha",
+   "nota": "6 años en marketing digital (desde 2020)."
+  },
+  {
+   "requisito": "MMM y medición de marca",
+   "evidencia": [],
+   "ajuste": "Parcial",
+   "nota": "MMM como proyecto de portafolio; sin brand lift."
+  },
+  {
+   "requisito": "Retail y eCommerce",
+   "evidencia": [],
+   "ajuste": "Brecha",
+   "nota": "Mi experiencia es fintech; el método de medición se traslada."
+  },
+  {
+   "requisito": "Posgrado en marketing e inglés",
+   "evidencia": [],
+   "ajuste": "Cumple",
+   "nota": "Magíster en Marketing (U. de Chile); TOEFL iBT 90."
+  }
+ ],
+ "guion": {
+  "escenas": [
+   {
+    "n": 1,
+    "rol": "hook",
+    "inicio_s": 0,
+    "fin_s": 7,
+    "locucion": "Si un cliente compra en la app, la web o la tienda, ¿qué inversión lo movió? Soy Paul.",
+    "en_pantalla": "App · Web · Tienda → ¿qué lo movió?",
+    "visual": "",
+    "fuente": [
+     "sistema"
+    ]
+   },
+   {
+    "n": 2,
+    "rol": "idea",
+    "inicio_s": 7,
+    "fin_s": 15,
+    "locucion": "Postulo a Subgerente de Marketing Digital en Paris con una idea: la medición ordena, el negocio decide; el valor está en esa línea.",
+    "en_pantalla": "La medición ordena. El negocio decide.",
+    "visual": "",
+    "fuente": [
+     "hipotesis"
+    ]
+   },
+   {
+    "n": 3,
+    "rol": "premisa",
+    "inicio_s": 15,
+    "fin_s": 21.5,
+    "locucion": "El cargo pide liderar la estrategia full funnel, medir el impacto de la inversión y coordinar equipos y agencias.",
+    "en_pantalla": "“Medir el impacto real de la inversión…”",
+    "visual": "",
+    "fuente": [
+     "ficha"
+    ]
+   },
+   {
+    "n": 4,
+    "rol": "evidencia",
+    "inicio_s": 21.5,
+    "fin_s": 34,
+    "locucion": "En Tenpo atribuyo con un MMP y mido incrementalidad con control. En Yape llevamos la facturación mensual de 40 a 140 mil dólares en 6 meses, coordinando agencias y un equipo transversal.",
+    "en_pantalla": "MMP · Incrementalidad · Agencias",
+    "visual": "",
+    "fuente": [
+     "tenpo-med",
+     "yape"
+    ]
+   },
+   {
+    "n": 5,
+    "rol": "conclusion",
+    "inicio_s": 34,
+    "fin_s": 41.5,
+    "locucion": "Por eso puedo aportar una estrategia digital donde cada peso invertido se mide, agencias alineadas y crecimiento que se puede probar.",
+    "en_pantalla": "Cada peso, medido · Crecimiento probado",
+    "visual": "",
+    "fuente": [
+     "hipotesis"
+    ]
+   },
+   {
+    "n": 6,
+    "rol": "cafe",
+    "inicio_s": 41.5,
+    "fin_s": 50,
+    "locucion": "Yo ya pedí el mío… ¿agendamos el suyo?",
+    "en_pantalla": "Agendar 20 min",
+    "visual": "",
+    "fuente": [
+     "sistema"
+    ]
+   }
+  ]
+ },
+ "numeros_permitidos": [
+  "6",
+  "20",
+  "40",
+  "140",
+  "900",
+  "89",
+  "0,30",
+  "0,67",
+  "2,5",
+  "4,5",
+  "95",
+  "200",
+  "4",
+  "8",
+  "2",
+  "1"
+ ],
+ "ids_permitidos": [
+  "sistema",
+  "ficha",
+  "hipotesis",
+  "yape",
+  "capitaria",
+  "tenpo-med",
+  "smart"
+ ],
+ "notas_cifras": {
+  "20": "Smart Campaign 20%; llamada de 20 minutos",
+  "6": "6 años de experiencia; 6 meses Yape",
+  "4": "4 mercados Capitaria"
+ },
+ "ficha_candidato": [
+  [
+   "Experiencia",
+   "6 años en marketing digital"
+  ],
+  [
+   "Medios",
+   "+USD 900K al año (Capitaria)"
+  ],
+  [
+   "Medición",
+   "Atribución e incrementalidad"
+  ],
+  [
+   "Formación",
+   "Magíster Marketing, U. de Chile"
+  ],
+  [
+   "Base",
+   "Santiago"
+  ]
+ ],
+ "razones": [
+  {
+   "eje": "Medición",
+   "titulo": "Cada peso invertido, medido",
+   "texto": "Atribución e incrementalidad con grupos de control en Tenpo; experimentos causales con confianza mayor a 95% en Yape."
+  },
+  {
+   "eje": "Crecimiento",
+   "titulo": "Estrategia ligada a ventas",
+   "texto": "Yape: facturación mensual de USD 40K a 140K en 6 meses; Capitaria: ingresos +89% con más de USD 900K al año en medios."
+  },
+  {
+   "eje": "IA",
+   "titulo": "Operación más eficiente",
+   "texto": "Smart Campaign: 20% de las acciones de marketing automatizadas con IA y aprobación humana."
+  }
+ ],
+ "demanda": {
+  "titulo": "Cómo ordenaría el marketing digital de Paris",
+  "etapas": [
+   {
+    "etapa": "Diagnóstico",
+    "titulo": "Qué mueve la venta",
+    "texto": "Mapa de inversión, atribución y conversión por canal y etapa del funnel.",
+    "ev": [
+     "capitaria"
+    ]
+   },
+   {
+    "etapa": "Medición",
+    "titulo": "Incrementalidad",
+    "texto": "Grupos de control y tests para saber qué suma de verdad.",
+    "ev": [
+     "tenpo-med",
+     "yape"
+    ]
+   },
+   {
+    "etapa": "Mix",
+    "titulo": "Reasignar la inversión",
+    "texto": "Más presupuesto a lo que demuestra impacto.",
+    "ev": [
+     "capitaria"
+    ]
+   },
+   {
+    "etapa": "Conversión",
+    "titulo": "CRO y CRM",
+    "texto": "Mejorar conversión y recompra con eCommerce y CRM.",
+    "ev": [
+     "tenpo-med"
+    ]
+   },
+   {
+    "etapa": "Equipo",
+    "titulo": "Agencias y equipos alineados",
+    "texto": "Objetivos, métricas y rituales comunes.",
+    "ev": [
+     "yape"
+    ]
+   }
+  ]
+ },
+ "brief_rol": {
+  "t": "Lo más importante del rol: que cada peso invertido en digital se asigne según el impacto que de verdad genera en la venta.",
+  "base": "Crecimiento digital = inversión × impacto medido × ejecución de equipos y agencias.",
+  "args": [
+   [
+    "Medir el impacto real",
+    [
+     "Atribución e incrementalidad por canal",
+     "Lectura full funnel: tráfico, conversión, recompra"
+    ]
+   ],
+   [
+    "Ejecutar mejor",
+    [
+     "Agencias con objetivos y métricas comunes",
+     "CRO y CRM para convertir y fidelizar"
+    ]
+   ]
+  ],
+  "pt": "Por lo tanto, los primeros 90 días son para auditar la medición de la inversión, priorizar el mix según incrementalidad y alinear agencias y equipos.",
+  "ev": [
+   "yape",
+   "capitaria"
+  ]
+ },
+ "briefs_ejemplo": [
+  {
+   "q": "Cada país reporta las conversiones de la app distinto.",
+   "t": "Antes de comparar hay que medir igual.",
+   "base": "Comparabilidad = mismo evento × misma definición × misma atribución.",
+   "args": [
+    [
+     "Definir",
+     [
+      "Catálogo de eventos común",
+      "Nomenclatura de campañas"
+     ]
+    ],
+    [
+     "Controlar",
+     [
+      "Chequeos de calidad diarios",
+      "Alertas cuando un evento cae"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: un estándar regional y una auditoría por país antes del próximo trimestre.",
+   "ev": [
+    "tenpo-med",
+    "capitaria"
+   ]
+  },
+  {
+   "q": "No sabemos si los push y emails suman ventas o solo se las atribuyen.",
+   "t": "Hay que medir incrementalidad, no solo atribución.",
+   "base": "Impacto = resultado del grupo expuesto − resultado del grupo de control.",
+   "args": [
+    [
+     "Diseñar",
+     [
+      "Grupo de control estable",
+      "Tamaño de muestra"
+     ]
+    ],
+    [
+     "Decidir",
+     [
+      "Escalar lo que suma",
+      "Cortar lo que no"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: grupos de control en las principales campañas propias y una lectura mensual.",
+   "ev": [
+    "tenpo-med",
+    "yape"
+   ]
+  },
+  {
+   "q": "Las agencias reportan resultados con métricas distintas.",
+   "t": "El estándar lo pone la marca, no cada agencia.",
+   "base": "Gobierno = taxonomía común × fuente única × reglas de uso.",
+   "args": [
+    [
+     "Acordar",
+     [
+      "Métricas y definiciones",
+      "Nomenclatura obligatoria"
+     ]
+    ],
+    [
+     "Integrar",
+     [
+      "Data mart único",
+      "Tablero compartido"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: un manual de medición para partners y un tablero único por país.",
+   "ev": [
+    "capitaria"
+   ]
+  }
+ ],
+ "chat": {
+  "saludo": "Hola. Preparé esta versión para el cargo de Subgerente de Marketing Digital en Paris. Pregunta lo que quieras sobre la experiencia de Paul, o elige una pregunta abajo.",
+  "sugeridas": [
+   "¿Cómo mide el impacto de la inversión?",
+   "¿Con qué agencias ha trabajado?",
+   "¿Ha liderado equipos?",
+   "¿Tiene experiencia en retail?",
+   "¿Qué ha automatizado con IA?"
+  ]
+ },
+ "perfil_completo": {
+  "habilidades": [
+   {
+    "grupo": "Liderazgo",
+    "items": [
+     "equipo transversal en Yape (2 analistas, 1 diseño, head de data, implementación)",
+     "agencias: Ogilvy, Rock n Roll",
+     "1 persona a cargo (Capitaria y Tenpo)"
+    ]
+   },
+   {
+    "grupo": "Canales",
+    "items": [
+     "Meta",
+     "Google Ads",
+     "TikTok",
+     "LinkedIn",
+     "Bing",
+     "DV360",
+     "CRM, push y email (CleverTap, HubSpot, Salesforce)",
+     "influencers",
+     "partners",
+     "ASO"
+    ]
+   },
+   {
+    "grupo": "Analítica",
+    "items": [
+     "SQL",
+     "BigQuery",
+     "Python",
+     "Excel",
+     "Power BI",
+     "Looker Studio",
+     "GA4",
+     "Singular (MMP)",
+     "deeplinks",
+     "SDK de CleverTap",
+     "nomenclatura UTM",
+     "atribución first touch"
+    ]
+   },
+   {
+    "grupo": "Experimentos",
+    "items": [
+     "A/B y holdout",
+     "grupos de control",
+     "incrementalidad e inferencia causal",
+     "propensión",
+     "K-means",
+     "Marketing Mix Modeling (proyecto de portafolio)"
+    ]
+   },
+   {
+    "grupo": "Operación e IA",
+    "items": [
+     "calendarios y briefs",
+     "coordinación de freelancers y partners",
+     "n8n",
+     "agentes de IA",
+     "Claude API",
+     "Gemini",
+     "APIs",
+     "deep links"
+    ]
+   }
+  ],
+  "formacion": [
+   {
+    "titulo": "Magíster en Marketing Digital",
+    "lugar": "Universidad de Chile",
+    "periodo": "2021–2023",
+    "detalle": "92/100 (nota 6,2/7) · Estadística, Data Analytics, Consumer Analytics"
+   },
+   {
+    "titulo": "Licenciatura en Comunicación",
+    "lugar": "Universidad Privada Boliviana",
+    "periodo": "2013–2018",
+    "detalle": "84/100"
+   }
+  ],
+  "certificaciones": [
+   "Meta Marketing Analytics Science (2024)",
+   "IBM Data Analytics Professional (2023)",
+   "Content Strategy · Colectivo 23 (2022)",
+   "Growth Hacking · Kurious (2021)",
+   "Professional Certified Marketer (PCM®) · American Marketing Association (en curso)"
+  ],
+  "idiomas": [
+   "Español nativo",
+   "Inglés B2 (TOEFL iBT 90)",
+   "Portugués intermedio"
+  ],
+  "referencias": [
+   {
+    "nombre": "Mauricio Rincón",
+    "cargo": "CRO",
+    "empresa": "Banco de Crédito de Bolivia",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   },
+   {
+    "nombre": "Mauricio Rojas",
+    "cargo": "",
+    "empresa": "Yape (Perú)",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   },
+   {
+    "nombre": "Rafael Hurtado",
+    "cargo": "",
+    "empresa": "Capitaria Latam",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   }
+  ],
+  "experiencia": [
+   {
+    "periodo": "oct 2025 – hoy",
+    "cargo": "Growth Specialist, Martech",
+    "empresa": "TenpoBank (Credicorp)",
+    "resumen": "Atribución con MMP, incrementalidad con grupos de control, SEO y CRO en campañas de activación y hábito; Smart Campaign: ~20% de las acciones de marketing automatizadas con IA y aprobación humana; una persona a cargo."
+   },
+   {
+    "periodo": "feb 2024 – sep 2025",
+    "cargo": "Senior Paid Media Manager",
+    "empresa": "Capitaria Latam",
+    "resumen": "~USD 1M/año con metas en Meta, Google y LinkedIn para Perú, Uruguay, Chile y México. Ingresos +89% (+USD 1M); conversión lead a cliente de 0,30% a 0,67%."
+   },
+   {
+    "periodo": "may 2021 – feb 2024",
+    "cargo": "Business Specialist, Paid Media & Owned Channels",
+    "empresa": "Yape (Credicorp)",
+    "resumen": "Proyecto de revenue: facturación mensual de pago de servicios de USD 40K a 140K en 6 meses, con modelos de propensión y experimentos de canales con inferencia causal (confianza mayor a 95%); coordiné un equipo transversal y agencias (Ogilvy, Rock n Roll); SEO, CRO y ASO en campañas de activación y hábito."
+   },
+   {
+    "periodo": "ene 2020 – may 2021",
+    "cargo": "Digital & Partnerships",
+    "empresa": "Fundación para el Periodismo · Bolivia Verifica",
+    "resumen": "Red de 50 medios; tráfico mensual de 20K a 500K; primer firmante boliviano de la red internacional de fact-checking de Poynter."
+   }
+  ]
+ },
+ "carta_texto": "Dear team,\n\n¡Hey! Aquí Paul, un boliviano en Chile hace ya casi cinco años. Llegué por un magíster en la Universidad de Chile y mi estadía se alargó: el país resultó ser una sorpresa apasionante, y aquí terminé de formarme en lo que hoy hago.\n\nSoy growth marketer, con seis años de trayectoria en marketing digital, principalmente en fintech y banca, una formación amplia en marketing y canales, y un dominio profundo en data, growth y martech. Me desenvuelvo en la intersección entre negocio y tecnología, apoyándome en herramientas no-code, flujos automatizados e inteligencia artificial para fortalecer la operación de los equipos de marketing.\n\nHoy busco desafíos que me permitan liderar la estrategia digital de una marca, dirigir equipos y agencias, y conectar cada peso invertido con su impacto en el negocio. Liderar el marketing digital de Paris responde precisamente a ese reto: una visión full funnel y omnicanal, medición real de la inversión y la capacidad de convertir datos, tecnología e IA en crecimiento.\n\nEn paralelo, me encuentro certificándome en distintas áreas que complementan mi experiencia y me acercan a mis objetivos profesionales, como el Professional Certified Marketer (PCM®) de la American Marketing Association.\n\nPara conocer mi trabajo con mayor detalle, preparé una versión interactiva de mi CV para este cargo. En ella encontrarán mis casos más relevantes, un video de presentación sobre por qué considero que mi perfil se ajusta a esta posición y un chat donde pueden plantear sus preguntas: https://etiennepaulandre-07.github.io/portafolios-postules/?v=v-paris-95585339\n\nQuedo atento a la posibilidad de conversar.\n\nBest,\nPaul E.\n+56 9 4620 8116 · etienne.paul.andre@gmail.com",
+ "guion_inputs": {
+  "hook": "Si un cliente compra en la app, la web o la tienda, ¿qué inversión lo movió?",
+  "idea_central": "la medición ordena, el negocio decide; el valor está en esa línea",
+  "cita_ficha": "Medir el impacto real de la inversión con atribución, incrementalidad y modelos de medición"
+ },
+ "video": {
+  "rol": [
+   "Subgerente de",
+   "Marketing Digital"
+  ],
+  "premisa_items": [
+   [
+    "estrategia full funnel",
+    "estrategia"
+   ],
+   [
+    "impacto de la inversión",
+    "impacto"
+   ],
+   [
+    "equipos y agencias",
+    "equipos"
+   ]
+  ],
+  "evid_chips": [
+   [
+    "agencias",
+    "agencias"
+   ],
+   [
+    "equipo transversal",
+    "equipo"
+   ]
+  ],
+  "concl_t": "Cada peso, medido",
+  "concl_key": "peso",
+  "chip_meta": "Paris",
+  "hook_nodos": [
+   "app",
+   "web",
+   "tienda",
+   "medios",
+   "CRM"
+  ],
+  "lados": [
+   "MEDICIÓN",
+   "NEGOCIO"
+  ],
+  "evid_nodos": [
+   "medios",
+   "atribución",
+   "grupo de control",
+   "venta"
+  ],
+  "evid_ok": "medido",
+  "evid_stack": "MMP · grupos de control · cohortes · IA",
+  "chips": [
+   "App",
+   "Web",
+   "Tienda",
+   "Medios"
+  ]
+ }
+}
