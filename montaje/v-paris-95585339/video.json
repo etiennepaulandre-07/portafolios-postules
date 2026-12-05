@@ -1,0 +1,65 @@
+{
+ "rol": [
+  "Subgerente de",
+  "Marketing Digital"
+ ],
+ "premisa_items": [
+  [
+   "estrategia full funnel",
+   "estrategia"
+  ],
+  [
+   "impacto de la inversión",
+   "impacto"
+  ],
+  [
+   "equipos y agencias",
+   "equipos"
+  ]
+ ],
+ "evid_chips": [
+  [
+   "agencias",
+   "agencias"
+  ],
+  [
+   "equipo transversal",
+   "equipo"
+  ]
+ ],
+ "concl_t": "Cada peso, medido",
+ "concl_key": "cada",
+ "chip_meta": "Paris",
+ "hook_nodos": [
+  "app",
+  "web",
+  "tienda",
+  "medios",
+  "CRM"
+ ],
+ "lados": [
+  "MEDICIÓN",
+  "NEGOCIO"
+ ],
+ "evid_nodos": [
+  "medios",
+  "atribución",
+  "grupo de control",
+  "venta"
+ ],
+ "evid_ok": "medido",
+ "evid_stack": "MMP · grupos de control · cohortes · IA",
+ "chips": [
+  "App",
+  "Web",
+  "Tienda",
+  "Medios"
+ ],
+ "cierre": "Paul Etienne · para Paris",
+ "concl_sub": [
+  [
+   "agencias alineadas",
+   "agencias"
+  ]
+ ]
+}
