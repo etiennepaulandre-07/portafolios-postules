@@ -1,0 +1,689 @@
+{
+ "empresa": "LATAM Airlines",
+ "cargo": "Líder de Martech",
+ "token": "v-latam-157eae7c",
+ "nombre": "Paul Andre Etienne Morales",
+ "nombre_corto": "Paul Etienne",
+ "titular": "Martech y Growth | Tagging y APIs de conversión | Audiencias y CRM | Automatización con IA",
+ "contacto": {
+  "email": "etienne.paul.andre@gmail.com",
+  "tel": "+56 9 4620 8116",
+  "ubicacion": "Santiago, Chile",
+  "linkedin": "https://www.linkedin.com/in/paul-andre-etienne-morales07",
+  "portafolio": "https://claude.ai/artifact/GN5ZobBi2Q6syeAcFJ6VQw"
+ },
+ "descripcion": "Growth marketer con perfil de data y estadística y 6 años en fintech (Tenpo, Yape, Capitaria). Tagging web y app, eventos vía API a plataformas, APIs de conversión, audiencias y CRM (CleverTap, Salesforce Marketing Cloud) y automatización de campañas con agentes de IA; lidera una célula de IA con 2 personas a cargo.",
+ "perfil": "Growth marketer con perfil de data y estadística y 6 años en fintech. Diseña y opera ecosistemas MarTech: tagging web y app con Google Tag Manager, eventos de front, back y offline enviados vía API a las plataformas, Meta Conversions API, audiencias y CRM (CleverTap, Salesforce Marketing Cloud con Advertising Connector) y automatización de la operación de campañas con agentes de IA. Lidera una célula de IA de marketing con 2 personas a cargo.",
+ "hilo": {
+  "tension": "LATAM necesita capturar, activar y gobernar audiencias en tiempo real en muchos mercados, con una operación de campañas que todavía tiene pasos manuales.",
+  "transformacion": "Un ecosistema MarTech donde los eventos llegan completos y a tiempo a las plataformas, las audiencias se sincronizan solas y taxonomías y UTMs se generan con IA.",
+  "prueba": "Tenpo: eventos de back vía API a plataformas, Meta CAPI y una célula de IA (2 personas) que traduce briefs en campañas; Capitaria: SFMC con Advertising Connector a Meta; Yape: GTM web y app y Meta CAPI.",
+  "puente": "Sin experiencia en aerolíneas, pero con el mismo problema resuelto en fintech: muchos canales, datos en tiempo real y una operación que debe escalar.",
+  "frase_firma": "la medición ordena, el negocio decide"
+ },
+ "casos": [
+  {
+   "id": "tenpo-ia",
+   "empresa": "Tenpo",
+   "titulo": "Célula de IA y Marketing Hub",
+   "resumen": "Lidero una célula de IA de Marketing Ops con 2 personas a cargo: operativizamos la operación de marketing con agentes y construimos un Marketing Hub, una capa de datos gobernada que se consulta vía chatbot. Smart Campaign traduce un brief en Jira en una campaña desplegada vía API (n8n, Apps Script), con aprobación humana.",
+   "cifras": [
+    "20% de las acciones de marketing automatizadas",
+    "2 personas a cargo"
+   ],
+   "periodo": "actual",
+   "eje": "Automatización",
+   "tags": [
+    "Agentes de IA",
+    "APIs",
+    "Marketing Hub"
+   ],
+   "metrica": {
+    "valor": "20%",
+    "que": "de las acciones de marketing, automatizadas"
+   }
+  },
+  {
+   "id": "tenpo-tag",
+   "empresa": "Tenpo",
+   "titulo": "Tagging y eventos hacia las plataformas",
+   "resumen": "Tagging de eventos de front de la app y offline; eventos de back enviados vía API a las plataformas para mejorar la atribución y el enriquecimiento; Meta Conversions API en la app; atribución con Singular (MMP); taxonomía de canales propios y nomenclador de campañas (en curso).",
+   "cifras": [],
+   "periodo": "actual",
+   "eje": "Tagging",
+   "tags": [
+    "Eventos",
+    "Conversions API",
+    "MMP"
+   ],
+   "metrica": {
+    "valor": "Front + back + offline",
+    "que": "eventos gobernados y enviados vía API"
+   }
+  },
+  {
+   "id": "capitaria",
+   "empresa": "Capitaria",
+   "titulo": "SFMC, UTMs y data mart en 4 mercados",
+   "resumen": "Salesforce Marketing Cloud conectado con Meta Ads mediante el Advertising Connector para activar audiencias; nomenclatura UTM y data mart diario en Python y Power BI que une Meta, Google Ads y Salesforce; más de USD 900K al año en medios en Perú, Uruguay, Chile y México.",
+   "cifras": [
+    "ingresos +89% (+USD 1M)",
+    "más de USD 900K al año en medios"
+   ],
+   "periodo": "2024–2025",
+   "eje": "Audiencias",
+   "tags": [
+    "SFMC",
+    "UTMs",
+    "Data mart"
+   ],
+   "metrica": {
+    "valor": "+89%",
+    "que": "ingresos (+USD 1M)"
+   }
+  },
+  {
+   "id": "yape",
+   "empresa": "Yape",
+   "titulo": "Tagging, audiencias y experimentos",
+   "resumen": "Tagging web y app con Google Tag Manager y Meta Conversions API en la app; audiencias con modelos de propensión y 8 clusters sobre 200K usuarios; experimentos de canales con inferencia causal (confianza mayor a 95%). La facturación mensual de pago de servicios subió de USD 40K a 140K en 6 meses, con un equipo transversal.",
+   "cifras": [
+    "facturación mensual de USD 40K a 140K en 6 meses",
+    "200K usuarios segmentados"
+   ],
+   "periodo": "2021–2024",
+   "eje": "Activación",
+   "tags": [
+    "GTM",
+    "Conversions API",
+    "Propensión"
+   ],
+   "metrica": {
+    "valor": "USD 40K → 140K",
+    "que": "facturación mensual en 6 meses"
+   }
+  }
+ ],
+ "matriz": [
+  {
+   "requisito": "Roadmap del ecosistema MarTech: analítica, tagging, CDP y AdTech",
+   "evidencia": [
+    "tenpo-tag",
+    "tenpo-ia"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Automatizar taxonomías, UTMs y sincronización de audiencias con IA",
+   "evidencia": [
+    "tenpo-ia",
+    "capitaria"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Guiar técnicamente al squad de MarTech",
+   "evidencia": [
+    "tenpo-ia"
+   ],
+   "ajuste": "Fuerte",
+   "nota": "Célula de IA con 2 personas a cargo."
+  },
+  {
+   "requisito": "Trabajo transversal con Marketing, Performance, Data y Arquitectura",
+   "evidencia": [
+    "yape",
+    "tenpo-ia"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "4+ años en funciones similares",
+   "evidencia": [
+    "tenpo-tag",
+    "capitaria",
+    "yape"
+   ],
+   "ajuste": "Fuerte",
+   "nota": "6 años en fintech."
+  },
+  {
+   "requisito": "Google Tag Manager, Google Ads, Meta Ads y SFMC",
+   "evidencia": [
+    "yape",
+    "capitaria"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Etiquetado web y app, y APIs de conversión",
+   "evidencia": [
+    "tenpo-tag",
+    "yape"
+   ],
+   "ajuste": "Fuerte"
+  },
+  {
+   "requisito": "Certificación Google Analytics / GMP",
+   "evidencia": [],
+   "ajuste": "Brecha",
+   "nota": "Tengo Meta Marketing Analytics Science."
+  },
+  {
+   "requisito": "Ingeniería o carrera afín con base analítica",
+   "evidencia": [],
+   "ajuste": "Parcial",
+   "nota": "Comunicación + Máster en Marketing con estadística y analítica de datos."
+  },
+  {
+   "requisito": "Inglés avanzado",
+   "evidencia": [],
+   "ajuste": "Parcial",
+   "nota": "TOEFL iBT 90."
+  }
+ ],
+ "guion": {
+  "escenas": [
+   {
+    "n": 1,
+    "rol": "hook",
+    "inicio_s": 0,
+    "fin_s": 8,
+    "locucion": "Si un pasajero busca un vuelo en la app, la web y un aviso, ¿qué dato llegó a tiempo para activarlo? Soy Paul.",
+    "en_pantalla": "App · Web · Aviso → ¿qué dato llegó?",
+    "visual": "",
+    "fuente": [
+     "sistema"
+    ]
+   },
+   {
+    "n": 2,
+    "rol": "idea",
+    "inicio_s": 8,
+    "fin_s": 16,
+    "locucion": "Postulo a Líder de Martech en LATAM con una idea: la medición ordena, el negocio decide; el valor está en esa línea.",
+    "en_pantalla": "La medición ordena. El negocio decide.",
+    "visual": "",
+    "fuente": [
+     "hipotesis"
+    ]
+   },
+   {
+    "n": 3,
+    "rol": "premisa",
+    "inicio_s": 16,
+    "fin_s": 23,
+    "locucion": "El cargo pide un ecosistema que capture, active y gobierne audiencias en tiempo real, y que automatice lo manual.",
+    "en_pantalla": "“Captura, activación y gobernanza de audiencias…”",
+    "visual": "",
+    "fuente": [
+     "ficha"
+    ]
+   },
+   {
+    "n": 4,
+    "rol": "evidencia",
+    "inicio_s": 23,
+    "fin_s": 36,
+    "locucion": "En Tenpo envío eventos de back vía API a las plataformas, y con mi célula de IA traducimos un brief en una campaña sin carga manual. En Yape configuramos Tag Manager y la API de conversiones.",
+    "en_pantalla": "Eventos vía API · Célula de IA · CAPI",
+    "visual": "",
+    "fuente": [
+     "tenpo-tag",
+     "tenpo-ia",
+     "yape"
+    ]
+   },
+   {
+    "n": 5,
+    "rol": "conclusion",
+    "inicio_s": 36,
+    "fin_s": 44.5,
+    "locucion": "Por eso puedo aportar un ecosistema martech donde los datos llegan a tiempo, las audiencias se activan sin fricción y el equipo decide.",
+    "en_pantalla": "Datos a tiempo · Audiencias activas",
+    "visual": "",
+    "fuente": [
+     "hipotesis"
+    ]
+   },
+   {
+    "n": 6,
+    "rol": "cafe",
+    "inicio_s": 44.5,
+    "fin_s": 52,
+    "locucion": "Yo ya pedí el mío… ¿agendamos el suyo?",
+    "en_pantalla": "Agendar 20 min",
+    "visual": "",
+    "fuente": [
+     "sistema"
+    ]
+   }
+  ]
+ },
+ "numeros_permitidos": [
+  "6",
+  "2",
+  "20",
+  "40",
+  "140",
+  "900",
+  "89",
+  "95",
+  "200",
+  "4",
+  "8"
+ ],
+ "ids_permitidos": [
+  "sistema",
+  "ficha",
+  "hipotesis",
+  "yape",
+  "capitaria",
+  "tenpo-tag",
+  "tenpo-ia"
+ ],
+ "notas_cifras": {
+  "2": "2 personas a cargo",
+  "20": "Smart Campaign 20%; 20 minutos",
+  "6": "6 años; 6 meses"
+ },
+ "ficha_candidato": [
+  [
+   "Experiencia",
+   "6 años en fintech"
+  ],
+  [
+   "Equipo",
+   "Célula de IA, 2 personas"
+  ],
+  [
+   "Tagging",
+   "GTM, CAPI, eventos vía API"
+  ],
+  [
+   "Formación",
+   "Máster en Marketing, U. de Chile"
+  ],
+  [
+   "Base",
+   "Santiago"
+  ]
+ ],
+ "razones": [
+  {
+   "eje": "Tagging",
+   "titulo": "Eventos completos y a tiempo",
+   "texto": "Eventos de front, back y offline vía API a las plataformas y Meta CAPI en Tenpo y Yape."
+  },
+  {
+   "eje": "Automatización",
+   "titulo": "Operación sin carga manual",
+   "texto": "Célula de IA con 2 personas: de brief a campaña vía API, con aprobación humana."
+  },
+  {
+   "eje": "Audiencias",
+   "titulo": "Activación conectada",
+   "texto": "SFMC con Advertising Connector a Meta en Capitaria; audiencias por propensión en Yape."
+  }
+ ],
+ "demanda": {
+  "titulo": "Cómo ordenaría el MarTech de LATAM",
+  "etapas": [
+   {
+    "etapa": "Diagnóstico",
+    "titulo": "Mapa de datos y procesos",
+    "texto": "Tagging, eventos, audiencias y pasos manuales por canal.",
+    "ev": [
+     "tenpo-tag"
+    ]
+   },
+   {
+    "etapa": "Estándar",
+    "titulo": "Taxonomía común",
+    "texto": "Eventos, UTMs y nomenclatura de campañas con dueño.",
+    "ev": [
+     "tenpo-tag",
+     "capitaria"
+    ]
+   },
+   {
+    "etapa": "Conexión",
+    "titulo": "APIs de conversión",
+    "texto": "Eventos de back y offline hacia las plataformas.",
+    "ev": [
+     "tenpo-tag",
+     "yape"
+    ]
+   },
+   {
+    "etapa": "Automatización",
+    "titulo": "IA en la operación",
+    "texto": "UTMs, taxonomías y audiencias generadas y sincronizadas.",
+    "ev": [
+     "tenpo-ia"
+    ]
+   },
+   {
+    "etapa": "Squad",
+    "titulo": "Roadmap y equipo",
+    "texto": "Prioridades claras y soluciones escalables.",
+    "ev": [
+     "tenpo-ia"
+    ]
+   }
+  ]
+ },
+ "brief_rol": {
+  "t": "Lo más importante del rol: que los datos de los clientes lleguen completos y a tiempo a cada plataforma, y que la operación de campañas deje de depender de pasos manuales.",
+  "base": "Ecosistema MarTech útil = eventos confiables × audiencias sincronizadas × operación automatizada.",
+  "args": [
+   [
+    "Datos que llegan",
+    [
+     "Taxonomía y tagging web, app y back",
+     "APIs de conversión y enriquecimiento"
+    ]
+   ],
+   [
+    "Operación que escala",
+    [
+     "UTMs y taxonomías generadas con IA",
+     "Sincronización de audiencias sin pasos manuales"
+    ]
+   ]
+  ],
+  "pt": "Por lo tanto, los primeros 90 días son para auditar el tagging y los flujos de audiencias, priorizar el roadmap y automatizar el primer proceso manual.",
+  "ev": [
+   "tenpo-tag",
+   "tenpo-ia"
+  ]
+ },
+ "briefs_ejemplo": [
+  {
+   "q": "Cada país reporta las conversiones de la app distinto.",
+   "t": "Antes de comparar hay que medir igual.",
+   "base": "Comparabilidad = mismo evento × misma definición × misma atribución.",
+   "args": [
+    [
+     "Definir",
+     [
+      "Catálogo de eventos común",
+      "Nomenclatura de campañas"
+     ]
+    ],
+    [
+     "Controlar",
+     [
+      "Chequeos de calidad diarios",
+      "Alertas cuando un evento cae"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: un estándar regional y una auditoría por país antes del próximo trimestre.",
+   "ev": [
+    "tenpo-med",
+    "capitaria"
+   ]
+  },
+  {
+   "q": "No sabemos si los push y emails suman ventas o solo se las atribuyen.",
+   "t": "Hay que medir incrementalidad, no solo atribución.",
+   "base": "Impacto = resultado del grupo expuesto − resultado del grupo de control.",
+   "args": [
+    [
+     "Diseñar",
+     [
+      "Grupo de control estable",
+      "Tamaño de muestra"
+     ]
+    ],
+    [
+     "Decidir",
+     [
+      "Escalar lo que suma",
+      "Cortar lo que no"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: grupos de control en las principales campañas propias y una lectura mensual.",
+   "ev": [
+    "tenpo-med",
+    "yape"
+   ]
+  },
+  {
+   "q": "Las agencias reportan resultados con métricas distintas.",
+   "t": "El estándar lo pone la marca, no cada agencia.",
+   "base": "Gobierno = taxonomía común × fuente única × reglas de uso.",
+   "args": [
+    [
+     "Acordar",
+     [
+      "Métricas y definiciones",
+      "Nomenclatura obligatoria"
+     ]
+    ],
+    [
+     "Integrar",
+     [
+      "Data mart único",
+      "Tablero compartido"
+     ]
+    ]
+   ],
+   "pt": "Por lo tanto: un manual de medición para partners y un tablero único por país.",
+   "ev": [
+    "capitaria"
+   ]
+  }
+ ],
+ "chat": {
+  "saludo": "Hola. Preparé esta versión para el cargo de Líder de Martech en LATAM. Pregunta lo que quieras sobre la experiencia de Paul, o elige una pregunta abajo.",
+  "sugeridas": [
+   "¿Qué ha implementado en tagging y APIs de conversión?",
+   "¿Ha usado Salesforce Marketing Cloud?",
+   "¿Cómo automatiza la operación de campañas?",
+   "¿Ha liderado equipos técnicos?",
+   "¿Tiene experiencia en aerolíneas?"
+  ]
+ },
+ "perfil_completo": {
+  "habilidades": [
+   {
+    "grupo": "Liderazgo",
+    "items": [
+     "célula de IA con 2 personas a cargo (Tenpo)",
+     "equipo transversal en Yape (analistas, diseño, data, implementación)"
+    ]
+   },
+   {
+    "grupo": "Canales",
+    "items": [
+     "Meta",
+     "Google Ads",
+     "TikTok",
+     "LinkedIn",
+     "Bing",
+     "DV360",
+     "CRM, push y email (CleverTap, HubSpot, Salesforce)",
+     "influencers",
+     "partners",
+     "ASO"
+    ]
+   },
+   {
+    "grupo": "Analítica",
+    "items": [
+     "SQL",
+     "BigQuery",
+     "Python",
+     "Excel",
+     "Power BI",
+     "Looker Studio",
+     "GA4",
+     "Singular (MMP)",
+     "deeplinks",
+     "SDK de CleverTap",
+     "nomenclatura UTM",
+     "atribución first touch"
+    ]
+   },
+   {
+    "grupo": "Experimentos",
+    "items": [
+     "A/B y holdout",
+     "grupos de control",
+     "incrementalidad e inferencia causal",
+     "propensión",
+     "K-means",
+     "Marketing Mix Modeling (proyecto de portafolio)"
+    ]
+   },
+   {
+    "grupo": "Operación e IA",
+    "items": [
+     "calendarios y briefs",
+     "coordinación de freelancers y partners",
+     "n8n",
+     "agentes de IA",
+     "Claude API",
+     "Gemini",
+     "APIs",
+     "deep links"
+    ]
+   }
+  ],
+  "formacion": [
+   {
+    "titulo": "Magíster en Marketing Digital",
+    "lugar": "Universidad de Chile",
+    "periodo": "2021–2023",
+    "detalle": "92/100 (nota 6,2/7) · Estadística, Data Analytics, Consumer Analytics"
+   },
+   {
+    "titulo": "Licenciatura en Comunicación",
+    "lugar": "Universidad Privada Boliviana",
+    "periodo": "2013–2018",
+    "detalle": "84/100"
+   }
+  ],
+  "certificaciones": [
+   "Meta Marketing Analytics Science (2024)",
+   "IBM Data Analytics Professional (2023)",
+   "Content Strategy · Colectivo 23 (2022)",
+   "Growth Hacking · Kurious (2021)",
+   "Professional Certified Marketer (PCM®) · American Marketing Association (en curso)"
+  ],
+  "idiomas": [
+   "Español nativo",
+   "Inglés B2 (TOEFL iBT 90)",
+   "Portugués intermedio"
+  ],
+  "referencias": [
+   {
+    "nombre": "Mauricio Rincón",
+    "cargo": "CRO",
+    "empresa": "Banco de Crédito de Bolivia",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   },
+   {
+    "nombre": "Mauricio Rojas",
+    "cargo": "",
+    "empresa": "Yape (Perú)",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   },
+   {
+    "nombre": "Rafael Hurtado",
+    "cargo": "",
+    "empresa": "Capitaria Latam",
+    "relacion": "",
+    "contacto": "En el CV en PDF"
+   }
+  ],
+  "experiencia": [
+   {
+    "periodo": "oct 2025 – hoy",
+    "cargo": "Growth Specialist, Martech",
+    "empresa": "TenpoBank (Credicorp)",
+    "resumen": "Célula de IA de Marketing Ops con 2 personas a cargo y Marketing Hub; Smart Campaign (brief a campaña vía API, ~20% de acciones automatizadas); tagging de front, back y offline, eventos vía API a plataformas, Meta CAPI y Singular."
+   },
+   {
+    "periodo": "feb 2024 – sep 2025",
+    "cargo": "Senior Paid Media Manager",
+    "empresa": "Capitaria Latam",
+    "resumen": "Más de USD 900K al año en medios en 4 países; SFMC con Advertising Connector a Meta; UTMs y data mart diario; ingresos +89% (+USD 1M)."
+   },
+   {
+    "periodo": "may 2021 – feb 2024",
+    "cargo": "Business Specialist, Paid Media & Owned Channels",
+    "empresa": "Yape (Credicorp)",
+    "resumen": "GTM web y app y Meta CAPI; audiencias por propensión; facturación mensual de USD 40K a 140K en 6 meses con experimentos causales (confianza >95%) y un equipo transversal."
+   },
+   {
+    "periodo": "ene 2020 – may 2021",
+    "cargo": "Digital & Partnerships",
+    "empresa": "Fundación para el Periodismo · Bolivia Verifica",
+    "resumen": "Red de 50 medios; tráfico mensual de 20K a 500K; primer firmante boliviano de la red internacional de fact-checking de Poynter."
+   }
+  ]
+ },
+ "carta_texto": "Dear team,\n\n¡Hey! Aquí Paul, un boliviano en Chile hace ya casi cinco años. Llegué por un magíster en la Universidad de Chile y mi estadía se alargó: el país resultó ser una sorpresa apasionante, y aquí terminé de formarme en lo que hoy hago.\n\nSoy growth marketer con perfil de data y estadística, con seis años de trayectoria en fintech y banca. Me muevo cómodo entre lo creativo y lo analítico, y en los últimos años me he especializado en martech: tagging, eventos, audiencias, CRM y automatización con IA, que es donde la operación de marketing gana escala.\n\nHoy busco liderar la estrategia y la arquitectura de un ecosistema martech a escala regional, guiar a un equipo técnico y trabajar codo a codo con marketing, performance y data. El rol de Líder de Martech en LATAM responde precisamente a ese reto: capturar y activar audiencias en tiempo real, conectar los datos con las plataformas y sacar lo manual de la operación de campañas.\n\nEn paralelo, me encuentro certificándome en distintas áreas que complementan mi experiencia, como el Professional Certified Marketer (PCM®) de la American Marketing Association.\n\nPara conocer mi trabajo con mayor detalle, preparé una versión interactiva de mi CV para este cargo. En ella encontrarán mis casos más relevantes, un video de presentación y un chat donde pueden plantear sus preguntas: https://etiennepaulandre-07.github.io/portafolios-postules/?v=v-latam-157eae7c\n\nQuedo atento a la posibilidad de conversar.\n\nBest,\nPaul E.\n+56 9 4620 8116 · etienne.paul.andre@gmail.com",
+ "guion_inputs": {
+  "hook": "Si un pasajero busca un vuelo en la app, la web y un aviso, ¿qué dato llegó a tiempo para activarlo?",
+  "idea_central": "la medición ordena, el negocio decide; el valor está en esa línea",
+  "cita_ficha": "Capturar, activar y gobernar audiencias digitales en tiempo real"
+ },
+ "video": {
+  "rol": [
+   "Líder de",
+   "Martech"
+  ],
+  "chip_meta": "LATAM",
+  "hook_ch": [
+   [
+    "App",
+    "app",
+    "app"
+   ],
+   [
+    "Web",
+    "web",
+    "web"
+   ],
+   [
+    "Aviso",
+    "aviso",
+    "web"
+   ]
+  ],
+  "premisa_items": [
+   [
+    "capturar y activar audiencias",
+    "capture"
+   ],
+   [
+    "gobernar en tiempo real",
+    "gobierne"
+   ],
+   [
+    "automatizar lo manual",
+    "automatice"
+   ]
+  ],
+  "concl_t": "Datos a tiempo",
+  "concl_key": "datos",
+  "concl_sub": [
+   [
+    "audiencias activas",
+    "audiencias"
+   ],
+   [
+    "equipo que decide",
+    "equipo"
+   ]
+  ],
+  "cierre": "Paul Etienne · para LATAM"
+ }
+}
