@@ -577,6 +577,25 @@ h1,h2,h3{letter-spacing:-.01em}
 .stk-i svg,.stk-i[data-d] svg{fill:var(--verde)}
 .stk-c:hover{border-color:var(--oro)}
 .stk-c:hover .stk-i svg{fill:var(--warn)}
+
+/* ===== Móvil (dic 2026) ===== */
+@media (max-width:640px){
+.ficha.f2{padding:26px 20px 0;background-image:none;border-radius:12px}
+.ficha.f2::after{content:"";position:absolute;right:-40px;top:-30px;width:180px;height:180px;background:url(assets/marca/panal-hero.svg) right top/auto 100% no-repeat;opacity:.35;pointer-events:none}
+.ficha.f2>*{position:relative;z-index:1}
+.ficha.f2 .label{font-size:10.5px;letter-spacing:.05em;max-width:80%}
+.ficha.f2 h1{font-size:clamp(30px,9vw,40px);line-height:1.04;letter-spacing:-.02em}
+.ficha.f2 .titular{font-size:17px;line-height:1.35}
+.ficha.f2 .contacto{font-size:14px;line-height:1.6}
+.ficha.f2 .desc{font-size:15.5px;line-height:1.55}
+.ficha.f2 .acts,.ficha.f2 .acciones{display:grid!important;grid-template-columns:minmax(0,1fr);gap:10px}
+.ficha.f2 .act{width:100%;text-align:center;justify-content:center;padding:13px 24px;font-size:15px}
+.ficha.f2 .spec{margin:18px -20px 0;padding:0 20px}
+.ficha.f2 .spec dd{font-size:15px}
+.f2 .spec dt:last-of-type,.f2 .spec dd:last-of-type{border-bottom:0}
+.call{background-image:none;padding:24px 20px}
+.sec-h h2{font-size:clamp(24px,7vw,30px);line-height:1.1}
+}
 </style>
 
 <div class="wrap">
@@ -637,7 +656,7 @@ h1,h2,h3{letter-spacing:-.01em}
             <div class="fl-stack">
               <div class="fl-c sm"><div class="fl-t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><b>Requisitos</b></div><span>Qué pide el cargo</span></div>
               <div class="fl-c sm"><div class="fl-t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Evidencia</b></div><span>Casos y cifras reales</span></div>
-              <div class="fl-c sm"><div class="fl-t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg><b>Guion</b></div><span>Video de 1 minuto</span></div>
+              <div class="fl-c sm"><div class="fl-t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16"/></svg><b>Guion</b></div><span>Video corto</span></div>
             </div></div>
           <div class="fl-col fl-mid"><div class="fl-n">04 Armado</div>
             <div class="fl-c fl-agent"><b>Agente de IA</b><i>con mis datos y plantillas</i><span>Arma el CV, la carta, el video y esta página. Propone; no publica.</span></div></div>
@@ -648,7 +667,7 @@ h1,h2,h3{letter-spacing:-.01em}
         </div>
         <div class="fl-out">
           <div><b>CV y carta</b><span>PDF con QR a esta página</span></div>
-          <div><b>Video de 1 minuto</b><span>Con mi voz, montado al ritmo</span></div>
+          <div><b>Video corto</b><span>Con mi voz, montado al ritmo</span></div>
           <div><b>Chat con evidencia</b><span>Responde solo con lo que hice</span></div>
           <div><b>Agenda</b><span>Horarios libres y videollamada</span></div>
         </div>
