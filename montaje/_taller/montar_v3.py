@@ -12,6 +12,7 @@ import montar as M
 
 TALLER, REPO, OFF, FPS = M.TALLER, M.REPO, M.OFF, 30
 W, H = 1280, 720
+RF = int(os.environ.get('RENDER_FPS', '30'))
 
 def pal_estimado(V):
     out = []
@@ -43,9 +44,9 @@ async def render(tmp, DUR, placas, salida, solo=None):
         await pg.goto('file://' + os.path.join(tmp, 'plantilla.html')); await pg.wait_for_function('ready()')
         ff = None
         if not solo:
-            ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+            ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(RF), '-i', '-',
                                   '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-preset', 'medium', salida], stdin=subprocess.PIPE)
-        ts = solo or [i / FPS for i in range(int(FPS * DUR))]
+        ts = solo or [i / RF for i in range(int(RF * DUR))]
         for t in ts:
             pl = await pg.evaluate(f'(()=>{{draw({t});return plate({t})}})()')
             png = await pg.screenshot(type='png', omit_background=True)
