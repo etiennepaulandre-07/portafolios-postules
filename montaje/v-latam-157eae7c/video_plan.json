@@ -1,0 +1,65 @@
+{
+ "generado": "2026-12-18T01:54:22.345Z",
+ "fuente": "pausas del audio",
+ "duracion_s": 50.1,
+ "escenas": [
+  {
+   "n": 1,
+   "rol": "hook",
+   "desde_s": 0.2,
+   "hasta_s": 7.41
+  },
+  {
+   "n": 2,
+   "rol": "idea",
+   "desde_s": 7.41,
+   "hasta_s": 15.33
+  },
+  {
+   "n": 3,
+   "rol": "premisa",
+   "desde_s": 15.33,
+   "hasta_s": 22.96
+  },
+  {
+   "n": 4,
+   "rol": "evidencia",
+   "desde_s": 22.96,
+   "hasta_s": 37.49
+  },
+  {
+   "n": 5,
+   "rol": "conclusion",
+   "desde_s": 37.49,
+   "hasta_s": 46.99
+  },
+  {
+   "n": 6,
+   "rol": "cafe",
+   "desde_s": 46.99,
+   "hasta_s": 49.78
+  }
+ ],
+ "clips": [
+  {
+   "id": "esc2-idea",
+   "tipo": "lipsync",
+   "foto": "frente",
+   "desde_s": 7.3100000000000005,
+   "hasta_s": 15.48
+  },
+  {
+   "id": "esc5-conclusion",
+   "tipo": "lipsync",
+   "foto": "frente",
+   "desde_s": 37.39,
+   "hasta_s": 47.14
+  },
+  {
+   "id": "esc6-cafe",
+   "tipo": "video",
+   "foto": "cafe",
+   "prompt": "He sits at a café table, glances at his watch, looks toward the door, then smiles at the camera and raises his coffee cup. Natural light, subtle handheld camera, cinematic, realistic."
+  }
+ ]
+}
