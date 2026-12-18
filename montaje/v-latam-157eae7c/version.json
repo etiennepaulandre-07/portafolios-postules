@@ -188,9 +188,9 @@
     "n": 1,
     "rol": "hook",
     "inicio_s": 0,
-    "fin_s": 8,
-    "locucion": "Si un pasajero busca un vuelo en la app, la web y un aviso, ¿qué dato llegó a tiempo para activarlo? Soy Paul.",
-    "en_pantalla": "App · Web · Aviso → ¿qué dato llegó?",
+    "fin_s": 18.5,
+    "locucion": "¿Qué señal nos permite medir la incrementalidad de nuestras campañas de marketing? ¿Qué información de cada área deberíamos traer como input a nuestro stack tecnológico? ¿Cómo debería estar gobernada esa información en las herramientas de marketing para mejorar los resultados y su trazabilidad? Ese es el tipo de desafíos de un Martech. Soy Paul.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
      "sistema"
@@ -199,60 +199,58 @@
    {
     "n": 2,
     "rol": "idea",
-    "inicio_s": 8,
-    "fin_s": 16,
-    "locucion": "Postulo a Líder de Martech en LATAM con una idea: la medición ordena, el negocio decide; el valor está en esa línea.",
-    "en_pantalla": "La medición ordena. El negocio decide.",
+    "inicio_s": 18.5,
+    "fin_s": 31.0,
+    "locucion": "Toda marca tiene inputs de datos descentralizados entre áreas y sistemas. Orquestarlos en una capa gobernada e ingestarlos en las herramientas de marketing, donde se concentra la inversión, da eficiencia operativa y trazabilidad end to end.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
-     "hipotesis"
+     "sistema"
     ]
    },
    {
     "n": 3,
     "rol": "premisa",
-    "inicio_s": 16,
-    "fin_s": 23,
-    "locucion": "El cargo pide un ecosistema que capture, active y gobierne audiencias en tiempo real, y que automatice lo manual.",
-    "en_pantalla": "“Captura, activación y gobernanza de audiencias…”",
+    "inicio_s": 31.0,
+    "fin_s": 37.5,
+    "locucion": "El cargo pide capturar, activar y gobernar audiencias en tiempo real, integrar datos con AdTech y automatizar lo manual.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
-     "ficha"
+     "sistema"
     ]
    },
    {
     "n": 4,
     "rol": "evidencia",
-    "inicio_s": 23,
-    "fin_s": 36,
-    "locucion": "En Tenpo envío eventos de back vía API a las plataformas, y con mi célula de IA traducimos un brief en una campaña sin carga manual. En Yape configuramos Tag Manager y la API de conversiones.",
-    "en_pantalla": "Eventos vía API · Célula de IA · CAPI",
+    "inicio_s": 37.5,
+    "fin_s": 57.0,
+    "locucion": "En Tenpo y en Yape, apps de banca, cada evento tiene alta granularidad y montos relevantes. He trabajado atribución con MMP, incrementalidad con grupos de control e inferencia causal, y modelos de propensión, K-means y Random Forest. Con una taxonomía y una parametría comunes enriquecemos los eventos vía API y mejoramos la señal que reciben las plataformas.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
-     "tenpo-tag",
-     "tenpo-ia",
-     "yape"
+     "sistema"
     ]
    },
    {
     "n": 5,
     "rol": "conclusion",
-    "inicio_s": 36,
-    "fin_s": 44.5,
-    "locucion": "Por eso puedo aportar un ecosistema martech donde los datos llegan a tiempo, las audiencias se activan sin fricción y el equipo decide.",
-    "en_pantalla": "Datos a tiempo · Audiencias activas",
+    "inicio_s": 57.0,
+    "fin_s": 71.5,
+    "locucion": "Por eso, este tipo de proyectos ayuda a un área de Martech a mejorar el performance de sus anuncios pagados y propios, con trazabilidad hasta la última línea financiera, coordinados con data para que los algoritmos aprendan con la ingesta correcta de datos.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
-     "hipotesis"
+     "sistema"
     ]
    },
    {
     "n": 6,
     "rol": "cafe",
-    "inicio_s": 44.5,
-    "fin_s": 52,
-    "locucion": "Yo ya pedí el mío… ¿agendamos el suyo?",
-    "en_pantalla": "Agendar 20 min",
+    "inicio_s": 71.5,
+    "fin_s": 79.0,
+    "locucion": "Si te interesa saber cómo proyecto esas oportunidades en este rol, te invito a una entrevista. Puedes agendarla en este enlace.",
+    "en_pantalla": "",
     "visual": "",
     "fuente": [
      "sistema"
