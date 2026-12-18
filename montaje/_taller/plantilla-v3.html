@@ -1,0 +1,156 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IT;src:url(fuentes-et/InterTight.ttf);font-weight:100 900}
+@font-face{font-family:IN;src:url(fuentes-et/Inter.ttf);font-weight:100 900}
+@font-face{font-family:JM;src:url(fuentes-et/JetBrainsMono.ttf);font-weight:100 800}
+html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script src="data.js"></script></head><body><canvas id="c" width="1280" height="720"></canvas>
+<script>
+/* CV Vivo · plantilla v3 · marca Et Marketing. Lienzo transparente: donde hay "placa" (Julia calculado) Python la pone detrás. */
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1280,H=720;
+const TINTA='#16130E',VERDE='#0E4D3A',VERDE2='#1F6B53',VERDE0='#0B3D2E',PAPEL='#F3EFE5',ORO='#D4B25E',OROSC='#B88A2C',CREMA='#EBDDB4',GRIS='#6E6A60';
+const cl=v=>v<0?0:v>1?1:v,E=t=>{t=cl(t);return t*t*(3-2*t)},L=(a,b,t)=>a+(b-a)*E(t);
+const back=t=>{t=cl(t);const s=1.6;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+const pop=(t,t0,d)=>t0==null||t<t0?0:back((t-t0)/(d||0.3));
+const img={};['simbolo-verde','simbolo-grande'].forEach(n=>{const i=new Image();i.src='fuentes-et/'+n+'.png';img[n]=i});
+let fontsOk=false;Promise.all(['800 40px IT','700 40px IT','600 40px IT','400 20px IN','500 20px JM','700 20px JM'].map(f=>document.fonts.load(f))).then(()=>fontsOk=true);
+const F=(w,s,f)=>`${w} ${s}px ${f||'IT'}`;
+function tx(s,X,Y,o){o=o||{};x.save();x.globalAlpha=cl(o.al==null?1:o.al);x.translate(X,Y);const sc=o.sc==null?1:o.sc;x.scale(sc,sc);
+ x.font=F(o.w||700,o.size||40,o.f);x.textAlign=o.align||'left';x.textBaseline=o.base||'alphabetic';x.letterSpacing=(o.track||0)+'px';x.fillStyle=o.col||PAPEL;x.fillText(s,0,0);x.restore()}
+function hexP(cx,cy,r,rot){x.beginPath();for(let k=0;k<6;k++){const a=Math.PI/180*(60*k+(rot==null?-90:rot));k?x.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a)):x.moveTo(cx+r*Math.cos(a),cy+r*Math.sin(a))}x.closePath()}
+function btn(cx,cy,w,h,fill){const k=h/2;x.beginPath();x.moveTo(cx-w/2+k,cy-h/2);x.lineTo(cx+w/2-k,cy-h/2);x.lineTo(cx+w/2,cy);x.lineTo(cx+w/2-k,cy+h/2);x.lineTo(cx-w/2+k,cy+h/2);x.lineTo(cx-w/2,cy);x.closePath();x.fillStyle=fill;x.fill()}
+function rr(X,Y,w,h,r,fill,stroke,lw){x.beginPath();x.roundRect(X,Y,w,h,r);if(fill){x.fillStyle=fill;x.fill()}if(stroke){x.strokeStyle=stroke;x.lineWidth=lw||1.5;x.stroke()}}
+function bg(col){x.fillStyle=col;x.fillRect(0,0,W,H)}
+function grid(al){x.save();x.strokeStyle=`rgba(235,221,180,${al||.05})`;x.lineWidth=1;for(let g=0;g<W;g+=40){x.beginPath();x.moveTo(g,0);x.lineTo(g,H);x.stroke()}for(let g=0;g<H;g+=40){x.beginPath();x.moveTo(0,g);x.lineTo(W,g);x.stroke()}x.restore()}
+function kicker(s,X,Y,al,col){tx(s.toUpperCase(),X,Y,{size:13,w:700,f:'JM',col:col||ORO,track:2,al})}
+const rnd=(n=>()=>((n=Math.imul(n^n>>>15,2246822519)>>>0)%10000)/10000)(11);
+/* palabras de la voz */
+const WS=D.words||[];const wsc=i=>WS.filter(w=>w[3]===i);
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f¿?¡!.,;:]/g,'');
+function at(i,pref,n){let c=0;for(const w of wsc(i)){if(norm(w[0]).startsWith(pref)){if(c===(n||0))return w[1];c++}}return null}
+function qEnd(i,k){let c=0;for(const w of wsc(i)){if(/\?$/.test(w[0])){if(c===k)return w[2];c++}}return null}
+/* subtítulos: franja tinta, palabra que suena en oro */
+function capt(t,i,y){const e=D.escenas[i],ws=wsc(i);if(!ws.length)return;let k=0;
+ const gs=(e.subs||[]).map(f=>{const n=f.replace(' — ',' ').split(/\s+/).length,g=ws.slice(k,k+n);k+=n;return g}).filter(g=>g.length);
+ let g=null;gs.forEach((q,j)=>{const fin=gs[j+1]?gs[j+1][0][1]-0.06:q[q.length-1][2]+0.45;if(t>=q[0][1]-0.06&&t<fin)g=q});if(!g)return;
+ const size=27;x.font=F(600,size);const sp=x.measureText(' ').width;const lines=[[]];let lw=0;
+ g.forEach(w=>{const ww=x.measureText(w[0]).width;if(lw+ww>980&&lines[lines.length-1].length){lines.push([]);lw=0}lines[lines.length-1].push([w,ww]);lw+=ww+sp});
+ const Y0=(y||662)-(lines.length-1)*38;
+ lines.forEach((ln,li)=>{const tot=ln.reduce((s,[,ww])=>s+ww,0)+sp*(ln.length-1);let X=W/2-tot/2;
+  rr(X-20,Y0+li*38-28,tot+40,38,4,'rgba(22,19,14,.86)');
+  ln.forEach(([w,ww])=>{const vis=t>=w[1]-0.04;const nx=WS[WS.indexOf(w)+1];const cur=vis&&t<(nx&&nx[3]===w[3]?nx[1]:w[2]+0.3);
+   tx(w[0],X,Y0+li*38,{size,w:600,col:cur?ORO:PAPEL,al:vis?1:0.28});X+=ww+sp})})}
+function marca(al){if(!img['simbolo-verde'].complete)return;x.save();x.globalAlpha=.75*(al==null?1:al);x.drawImage(img['simbolo-verde'],W-58,22,22,42);x.restore()}
+/* ---------------- escenas ---------------- */
+const S={
+ hook(t,e,i){bg(TINTA);grid(.04);
+  const q1=qEnd(i,0),q2=qEnd(i,1),q3=qEnd(i,2),tD=at(i,'ese'),tP=at(i,'soy');
+  const fase=t<q1+0.1?1:t<q2+0.1?2:t<(tD||q3+0.1)?3:4;
+  const sl=t0=>E((t-t0)/0.35);
+  if(fase===1){kicker('01 · Señal',80,96,sl(e.a));
+   const X0=120,X1=1160,Y0=520,Yt=170,k=E((t-e.a-0.3)/2.6);
+   x.strokeStyle='rgba(235,221,180,.35)';x.lineWidth=1;x.beginPath();x.moveTo(X0,Y0);x.lineTo(X1,Y0);x.moveTo(X0,Y0);x.lineTo(X0,Yt);x.stroke();
+   ['S1','S2','S3','S4','S5','S6','S7','S8'].forEach((s,j)=>tx(s,X0+j*(X1-X0)/7,Y0+24,{size:12,f:'JM',w:500,col:GRIS,align:'center'}));
+   const cv=s=>Y0-60-40*s-10*Math.sin(s*7),cc=s=>Y0-60-210*Math.pow(s,1.3)-14*Math.sin(s*9);
+   const tI=at(i,'incrementalidad');const fi=tI?E((t-tI)/0.6):0;
+   if(fi>0){x.save();x.globalAlpha=.22*fi;x.fillStyle=ORO;x.beginPath();for(let s=0;s<=k;s+=.01){const X=X0+s*(X1-X0);s?x.lineTo(X,cc(s)):x.moveTo(X,cc(s))}for(let s=k;s>=0;s-=.01)x.lineTo(X0+s*(X1-X0),cv(s));x.closePath();x.fill();x.restore();
+    tx('incrementalidad',X0+k*(X1-X0)-10,(cc(k)+cv(k))/2+8,{size:20,f:'JM',w:700,col:ORO,align:'right',al:fi})}
+   [[cv,GRIS,2,'control'],[cc,ORO,3.5,'campaña']].forEach(([f,col,lw,lab])=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let s=0;s<=k;s+=.005){const X=X0+s*(X1-X0);s?x.lineTo(X,f(s)):x.moveTo(X,f(s))}x.stroke();
+    x.fillStyle=col;x.beginPath();x.arc(X0+k*(X1-X0),f(k),5,0,7);x.fill();tx(lab,X0+k*(X1-X0)+12,f(k)+5,{size:14,f:'JM',w:500,col,al:k})})}
+  else if(fase===2){kicker('02 · Inputs',80,96,sl(q1));
+   const areas=['Ventas','Producto','CRM','Medios','Finanzas'],sx=170,tx0=1010,ty=350;
+   areas.forEach((a,j)=>{const Y=170+j*90,p=pop(t,q1+0.1+j*0.12,0.35);x.save();x.translate(sx,Y);x.scale(p,p);hexP(0,0,30);x.fillStyle=VERDE;x.fill();x.strokeStyle=ORO;x.lineWidth=1.2;x.stroke();x.restore();
+    tx(a,sx+48,Y+6,{size:18,f:'JM',w:500,al:p});
+    x.strokeStyle='rgba(235,221,180,.18)';x.lineWidth=1;x.beginPath();x.moveTo(sx+150,Y);x.bezierCurveTo(600,Y,700,ty,tx0-90,ty);x.stroke();
+    for(let d=0;d<3;d++){const f=((t-q1)*0.55+j*0.17+d*0.33)%1;if(t<q1+0.4)continue;const u=1-f;const bx=u*u*u*(sx+150)+3*u*u*f*600+3*u*f*f*700+f*f*f*(tx0-90),by=u*u*u*Y+3*u*u*f*Y+3*u*f*f*ty+f*f*f*ty;
+     const late=(j+d)%3===1;x.fillStyle=late?GRIS:ORO;x.beginPath();x.arc(bx,by,late?4:5.5,0,7);x.fill()}});
+   const ps=pop(t,q1+0.6,0.4);x.save();x.translate(tx0,ty);x.scale(ps,ps);hexP(0,0,92);x.fillStyle=VERDE;x.fill();x.strokeStyle=ORO;x.lineWidth=2;x.stroke();x.restore();
+   tx('stack',tx0,ty-4,{size:26,w:800,align:'center',al:ps});tx('de marketing',tx0,ty+22,{size:13,f:'JM',w:500,col:CREMA,align:'center',al:ps})}
+  else if(fase===3){kicker('03 · Gobierno',80,96,sl(q2));
+   const cols=['área','evento','dueño','regla','estado'],X=[120,330,560,760,980];
+   cols.forEach((s,j)=>tx(s,X[j],170,{size:13,f:'JM',w:500,col:GRIS,al:sl(q2)}));
+   const rows=[['Ventas','compra_confirmada','Comercial','monto > 0'],['Producto','evento_app','Producto','schema v3'],['CRM','audiencia_sync','Martech','24 h'],['Medios','conversion_api','Performance','dedupe'],['Finanzas','ingreso_neto','Finanzas','cierre diario']];
+   rows.forEach((r,j)=>{const t0=q2+0.25+j*0.32,Y=200+j*72,a=E((t-t0)/0.3);if(a<=0)return;x.save();x.globalAlpha=a;x.translate((1-a)*40,0);rr(100,Y,1080,58,6,'rgba(235,221,180,.05)','rgba(235,221,180,.12)',1);
+    r.forEach((s,k)=>tx(s,X[k],Y+36,{size:k?17:18,f:k?'JM':'IT',w:k?500:700,col:k?CREMA:PAPEL}));
+    const ok=t>=t0+0.9;hexP(X[4]+14,Y+29,11);x.fillStyle=ok?ORO:'transparent';x.fill();x.strokeStyle=ok?ORO:GRIS;x.lineWidth=1.5;x.stroke();tx(ok?'gobernado':'pendiente',X[4]+34,Y+35,{size:15,f:'JM',w:500,col:ok?ORO:GRIS});x.restore()})}
+  else{const tE=tD||q3;tx('Ese es el tipo de',90,280,{size:62,w:800,sc:pop(t,tE,0.3)});tx('desafíos de un Martech.',90,352,{size:62,w:800,col:ORO,sc:pop(t,at(i,'desafios')||tE,0.3)})}
+  if(tP&&t>=tP){const p=E((t-tP)/0.4);x.save();x.translate(0,(1-p)*120);x.fillStyle=VERDE;x.beginPath();x.moveTo(60,470);x.lineTo(600,470);x.lineTo(640,512);x.lineTo(600,554);x.lineTo(60,554);x.closePath();x.fill();
+   x.fillStyle=ORO;x.fillRect(60,470,6,84);tx('Paul André Etienne',88,509,{size:30,w:800});kicker('Martech Specialist',88,538,1);x.restore()}
+  marca();capt(t,i,fase===1?640:662)},
+ idea(t,e,i){/* placa: caos → Julia → símbolo */
+  x.fillStyle='rgba(11,61,46,.0)';
+  const it=[['Inputs descentralizados','descentralizados'],['Capa gobernada','gobernada'],['Herramientas de marketing','herramientas'],['Eficiencia operativa','eficiencia'],['Trazabilidad end to end','trazabilidad']];
+  kicker('La idea',90,120,E((t-e.a)/0.4));
+  const vis=it.map(([s,k])=>[s,at(i,k)]).filter(([,t0])=>t0!=null&&t>=t0-0.05);
+  vis.forEach(([s,t0],j)=>{const last=j===vis.length-1;const Y=190+j*72;const p=pop(t,t0,0.3);
+   x.save();x.globalAlpha=last?1:0.55;x.translate(90,Y);x.scale(p,p);hexP(12,-12,11);x.fillStyle=ORO;x.fill();x.restore();
+   tx(s,122,Y,{size:last?40:32,w:800,col:last?PAPEL:CREMA,al:(last?1:0.6)*p})});
+  capt(t,i)},
+ premisa(t,e,i){/* placa: zoom en espirales doradas de Julia */
+  x.fillStyle='rgba(22,19,14,.84)';x.fillRect(0,0,560,H);x.fillStyle=ORO;x.fillRect(560,0,3,H);
+  kicker('Lo que pide el cargo',70,120,E((t-e.a)/0.4));
+  const it=[['Capturar, activar y gobernar','audiencias en tiempo real','capturar'],['Integrar datos','con AdTech','integrar'],['Automatizar','lo manual','automatizar']];
+  it.forEach(([a,b,k],j)=>{const t0=at(i,k);if(t0==null||t<t0-0.05)return;const Y=200+j*130,p=pop(t,t0,0.35);
+   x.save();x.translate(96,Y+6);x.scale(p,p);hexP(0,0,24);x.fillStyle=VERDE;x.fill();x.strokeStyle=ORO;x.lineWidth=1.2;x.stroke();x.restore();
+   tx(String(j+1).padStart(2,'0'),96,Y+12,{size:15,f:'JM',w:700,col:ORO,align:'center',al:p});
+   tx(a,140,Y+4,{size:28,w:800,al:p});tx(b,140,Y+38,{size:22,w:600,col:CREMA,al:p})});
+  marca();capt(t,i)},
+ evidencia(t,e,i){bg(TINTA);grid(.035);
+  const tH=at(i,'he'),tT=at(i,'taxonomia');const fase=tH==null||t<tH-0.05?1:(tT==null||t<tT-0.05?2:3);
+  const sl=t0=>E((t-t0)/0.3);
+  if(fase===1){kicker('Tenpo · Yape — apps de banca',80,96,sl(e.a));
+   const p=sl(e.a+0.3);x.save();x.globalAlpha=p;rr(120,150,620,330,10,'rgba(235,221,180,.04)','rgba(235,221,180,.16)',1);
+   tx('evento',150,195,{size:14,f:'JM',w:500,col:GRIS});
+   const kv=[['nombre','"pago_servicio"'],['monto','184.900'],['canal','"app"'],['segmento','"activo_30d"'],['timestamp','"2025-06-12T10:41:07Z"']];
+   const tM=at(i,'montos');kv.forEach(([k,v],j)=>{const Y=240+j*44;const hi=k==='monto'&&tM&&t>=tM;tx(k,150,Y,{size:19,f:'JM',w:500,col:CREMA});tx(v,330,Y,{size:19,f:'JM',w:700,col:hi?ORO:PAPEL});
+    if(hi){x.strokeStyle=ORO;x.lineWidth=1.5;x.strokeRect(318,Y-24,150,34)}});
+   tx('ejemplo ilustrativo',720,470,{size:11,f:'JM',w:500,col:GRIS,align:'right'});x.restore();
+   const tG=at(i,'granularidad');if(tG&&t>=tG){const g=E((t-tG)/0.8);for(let j=0;j<18;j++){const X=820+(j%6)*66,Y=170+Math.floor(j/6)*96;x.save();x.globalAlpha=g*(0.35+0.65*((j*7)%5)/4);hexP(X,Y,26);x.strokeStyle=ORO;x.lineWidth=1.2;x.stroke();x.restore()}
+    tx('granularidad',1030,500,{size:16,f:'JM',w:500,col:ORO,align:'center',al:g})}}
+  else if(fase===2){kicker('Modelos y medición',80,96,sl(tH));
+   const g=sl(tH);for(let r=0;r<9;r++)for(let q=0;q<16;q++){const X=560+q*44+(r%2)*22,Y=150+r*38;const d=Math.hypot((X-900)/300,(Y-310)/180);const v=Math.exp(-d*d*1.4);
+    x.save();x.globalAlpha=g*(0.15+0.85*v);hexP(X,Y,19);x.fillStyle=v>0.6?ORO:v>0.3?VERDE2:VERDE;x.fill();x.restore()}
+   const ch=[['MMP','mmp'],['Incrementalidad','incrementalidad'],['Grupos de control','control'],['Inferencia causal','causal'],['Propensión','propension'],['K-means','k-means'],['Random Forest','random']];
+   ch.forEach(([s,k],j)=>{const t0=at(i,k);if(t0==null||t<t0-0.05)return;const p=pop(t,t0,0.3);const Y=160+j*62;
+    x.save();x.translate(90,Y);x.scale(p,p);x.font=F(700,22);const w=x.measureText(s).width+56;btn(w/2,0,w,44,j<3?VERDE:'rgba(212,178,94,.16)');x.restore();
+    tx(s,118,Y+8,{size:22,w:700,col:j<3?PAPEL:ORO,al:p})})}
+  else{kicker('Taxonomía y parametría',80,96,sl(tT));
+   const rows=[['pago_servicio','monto, canal, segmento'],['recarga','monto, operador'],['transferencia','monto, destino'],['apertura_app','origen, deeplink']];
+   rows.forEach((r,j)=>{const Y=160+j*70,a=sl(tT+0.15+j*0.15);x.save();x.globalAlpha=a;rr(90,Y,520,54,6,'rgba(235,221,180,.05)','rgba(235,221,180,.14)',1);tx(r[0],112,Y+34,{size:18,f:'JM',w:700});tx(r[1],330,Y+34,{size:15,f:'JM',w:500,col:CREMA});x.restore()});
+   const tA=at(i,'api'),tE=at(i,'enriquecemos');const pa=tE?E((t-tE)/0.4):0;
+   x.save();x.globalAlpha=pa;x.translate(760,310);hexP(0,0,56);x.fillStyle=VERDE;x.fill();x.strokeStyle=ORO;x.lineWidth=2;x.stroke();x.restore();tx('API',760,318,{size:24,w:800,align:'center',al:pa});
+   const pl=[['Meta CAPI',190],['Google Ads',310],['MMP',430]];pl.forEach(([s,Y],j)=>{const p=tA?pop(t,tA+0.15+j*0.12,0.3):0;x.save();x.globalAlpha=p;x.strokeStyle='rgba(212,178,94,.5)';x.lineWidth=1.5;x.beginPath();x.moveTo(816,310);x.lineTo(990,Y);x.stroke();x.restore();
+    x.save();x.translate(1080,Y);x.scale(p,p);btn(0,0,190,48,'rgba(212,178,94,.14)');x.restore();tx(s,1080,Y+7,{size:19,w:700,col:ORO,align:'center',al:p});
+    if(tA&&t>tA+0.4){const f=((t-tA)*0.9+j*0.3)%1;x.fillStyle=ORO;x.beginPath();x.arc(816+f*(990-816),310+f*(Y-310),5,0,7);x.fill()}});
+   rows.forEach((r,j)=>{if(!pa)return;const Y=187+j*70;x.save();x.globalAlpha=pa*0.5;x.strokeStyle='rgba(235,221,180,.3)';x.beginPath();x.moveTo(612,Y);x.lineTo(704,310);x.stroke();x.restore()});
+   const tS=at(i,'senal');if(tS&&t>=tS){const k=E((t-tS)/1.4);x.save();x.strokeStyle=ORO;x.lineWidth=2.5;x.beginPath();for(let X=90;X<=610;X+=3){const n=(1-k)*14*Math.sin(X*0.9)*Math.cos(X*0.37);const Y=540-26*Math.sin((X-90)/520*Math.PI*2)+n;X===90?x.moveTo(X,Y):x.lineTo(X,Y)}x.stroke();x.restore();tx('señal más limpia',90,598,{size:15,f:'JM',w:500,col:ORO,al:k})}}
+  marca();capt(t,i)},
+ conclusion(t,e,i){/* placa: To be con la forma Julia de LATAM */
+  const k0=E((t-e.a-0.2)/0.5);kicker('Por eso',80,96,k0,CREMA);
+  const cards=[['Anuncios pagados','performance','pagados'],['Canales propios','performance','propios'],['Última línea','trazabilidad financiera','financiera'],['Ingesta correcta','aprendizaje de algoritmos','ingesta']];
+  const vis=cards.filter(([, ,k])=>{const t0=at(i,k);return t0!=null&&t>=t0-0.05});
+  if(vis.length){x.fillStyle='rgba(22,19,14,.84)';rr(60,470,1160,140,10,'rgba(22,19,14,.84)')}
+  vis.forEach(([a,b,k],j)=>{const t0=at(i,k),p=pop(t,t0,0.3),X=84+j*284;x.save();x.globalAlpha=p;x.fillStyle=ORO;x.fillRect(X,492,252,3);x.restore();
+   tx(a,X,535,{size:24,w:800,al:p});tx(b,X,566,{size:14,f:'JM',w:500,col:CREMA,al:p})});
+  marca();capt(t,i,664)},
+ cafe(t,e,i){const fin=D.firma||e.b;
+  if(t<fin){bg(VERDE);x.save();x.globalAlpha=.08;for(let r=0;r<10;r++)for(let q=0;q<18;q++){hexP(q*80+(r%2)*40,r*70,40);x.strokeStyle=CREMA;x.lineWidth=1;x.stroke()}x.restore();
+   const im=img['simbolo-grande'];if(im.complete){const s=1+0.03*Math.sin(t*3.2);x.save();x.translate(1000,330);x.scale(s,s);x.shadowColor=ORO;x.shadowBlur=24+16*Math.sin(t*3.2);x.drawImage(im,-im.width/2*0.85,-im.height/2*0.85,im.width*0.85,im.height*0.85);x.restore()}
+   kicker('Siguiente paso',90,170,E((t-e.a)/0.4));
+   tx('¿Cómo proyecto esas',90,250,{size:52,w:800,sc:pop(t,e.a+0.2,0.3)});tx('oportunidades en este rol?',90,312,{size:52,w:800,col:ORO,sc:pop(t,at(i,'oportunidades')||e.a+0.5,0.3)});
+   const tA=at(i,'agendarla')||at(i,'entrevista');const p=pop(t,tA,0.35);x.save();x.translate(250,420);x.scale(p,p);btn(0,0,320,64,ORO);x.restore();tx('Agendar entrevista',250,429,{size:23,w:700,col:TINTA,align:'center',al:p});
+   capt(t,i)}
+  else{/* placa: Trazo (firma) */ const a=E((t-fin-1.6)/0.6);x.fillStyle='rgba(22,19,14,.0)';tx('Paul André Etienne',W/2,640,{size:26,w:800,align:'center',al:a});kicker('para LATAM',W/2-46,668,a)}}
+};
+/* qué placa va detrás en cada instante (Python la compone) */
+window.plate=function(t){const n=D.escenas.length;let i=D.escenas.findIndex(e=>t>=e.a&&t<e.b);if(i<0)i=n-1;const e=D.escenas[i],k=t-e.a;
+ if(e.rol==='idea')return['caos',k];
+ if(e.rol==='premisa')return['portada',3.6+k*(7.8/Math.max(1,e.b-e.a))];
+ if(e.rol==='conclusion')return['tobe',k];
+ if(e.rol==='cafe'&&t>=(D.firma||e.b))return['portada',Math.min(3.35,t-D.firma)];
+ return null};
+window.draw=function(t){x.clearRect(0,0,W,H);const n=D.escenas.length;let i=D.escenas.findIndex(e=>t>=e.a&&t<e.b);if(i<0)i=n-1;const e=D.escenas[i],k=t-e.a;
+ x.save();if(i>0&&k<0.22)x.translate((1-E(k/0.22))*90,0);S[e.rol](t,e,i);x.restore();
+ if(i>0&&k<0.08){x.globalAlpha=0.25*(1-k/0.08);bg(PAPEL);x.globalAlpha=1}
+ if(i===0&&t<0.35){x.globalAlpha=1-E(t/0.35);bg(TINTA);x.globalAlpha=1}};
+window.ready=()=>fontsOk&&Object.values(img).every(i=>i.complete);
+</script></body></html>
